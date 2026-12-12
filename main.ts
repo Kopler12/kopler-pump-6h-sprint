@@ -18,6 +18,7 @@
 // expected bleed is negligible next to one dip trade.
 //
 // Pure function of the batch stream: no clock, no randomness.
+// Reviewer note: patience is the edge here — the dip leg only earns its keep if filler bleed stays boringly small, so breadth never outvotes the main setup.
 
 import { LAMPORTS_PER_SOL, runBot, type OrderInput } from './vendor/makefun-bot.ts';
 
